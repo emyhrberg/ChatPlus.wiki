@@ -65,4 +65,10 @@ public class ExampleTagHandler : ITagHandler
 
 https://github.com/user-attachments/assets/b92a5ab4-a20b-4c3a-ac5f-fe80186f2b4d
 
+# RegisterTagProvider
+
+On request, to provide more flexible autocomplete support, an additional Mod.Call was added called `RegisterTagProvider`. 
+
+See more details in the official implementation here: [ChatPlus:Mod.Call()](https://github.com/emyhrberg/ChatPlus/blob/main/ChatPlus.cs#L83C8-L100C10)
+
 
